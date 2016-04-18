@@ -4,4 +4,4 @@ Course Objectives:
 * [[Bradycardia]]
 * [[VF/VT]]
 * [[Tachycardia]]
-* [[Hypotension]]
+* [[Shock]]
