@@ -30,17 +30,19 @@ A discussion of how to set the right tone and mood with the group and how to eng
 
 **1145**: Lunch
 
-1215	In depth review 4 stations
-	V fib/PEA/Tachy/Brady – rotate q 30 min
-THIS IS OUR CHANCE FOR QUALITY CONTROL – WE SHOULD REVIEW EACH STATION/CONTENT AND SHOW HOW DIFFERENT GROUPS WILL REQUIRE US TO TEACH DIFFERENT THINGS
-COMMENTS??????
-V FIB	TAREK
-PEA 	PEDDLE
-TACHY	CHRISTINE
-BRADY	DAVE
+**1215**: In-depth review of four stations - 
+Review of the following stations, each for 30 minutes:
+* [[Ventricular fibrillation and tachycardia]] (VF/VT) (Tarek)
+* [[Pulseless Electrical Activity]] (PEA) (Peddle)
+* [[Tachycardia]] (Christine)
+* [[Bradycardia]] (Dave)
 
-1415	Mega Codes WHAT DO WE PUT IN A MEGACODE – DAVE (SEE HEART AND STROKE PROPAGANDA)
-1415	Practice teaching – rotate x 2-4 stations setup
-	Students say who they are teaching/rest role play
-	COULD BE A STATION OR A MEGACODE
-1600	setting up courses /questions /wrap up/ London plan moving ahead
+The purpose of these sessions is to ensure standardized delivery of content to all providers. Each station will consist of a review of content and objectives
+
+**1415** Mega Codes WHAT DO WE PUT IN A MEGACODE – DAVE (SEE HEART AND STROKE PROPAGANDA)
+
+**1415** Practice teaching – 
+This session will consist of rotating through 2-4 stations. Learners will role-play instructors and other learners. This could be any of the above stations or a megacode.
+
+**1600** Wrap-up - 
+A discussion of how to organize and setup courses, a review of the plan for Southwestern Ontario, and a forum for questions and concerns.
