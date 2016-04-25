@@ -32,8 +32,8 @@ A discussion of how to set the right tone and mood with the group and how to eng
 
 **1215**: In-depth review of four stations - 
 Review of the following stations, each for 30 minutes:
-* [[Ventricular fibrillation and tachycardia]] (VF/VT) (Tarek)
-* [[Pulseless Electrical Activity]] (PEA) (Peddle)
+* [[Ventricular fibrillation and tachycardia (VF/VT)|VF/VT]] (Tarek)
+* [[Pulseless Electrical Activity (PEA)|PEA]] (Peddle)
 * [[Tachycardia]] (Christine)
 * [[Bradycardia]] (Dave)
 
