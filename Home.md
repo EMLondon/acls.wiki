@@ -14,3 +14,10 @@ These objectives are to be used for teaching various ACLS stations
 
 ## Instructor Course Objectives
 * [[Instructor course schedule]] - A sample course for the schedule
+
+## CME Credits
+* Attendance of courses:
+** [CFPC](http://www.cfpc.ca/uploadedFiles/CPD/Mainpro_-_Maintenance_of_Proficiency/CPD_Activities_that_Qualify_for_MainPro/Advanced%20Life%20Support%20Programs.pdf): 0.5 Mainpro C credits up to 8 M-C credits per 5-year cycle, then 1 Mainpro M1 credit per hour.
+
+* Teaching of courses:
+** [CFPC](http://www.cfpc.ca/uploadedFiles/CPD/Mainpro_-_Maintenance_of_Proficiency/CPD_Activities_that_Qualify_for_MainPro/Advanced%20Life%20Support%20Programs.pdf): See page 2. It's complicated.
